@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haarnio | Palvelut Rataskuja 4</title>
+  <meta name="description" content="Haarnio – palvelua Rataskujalla. Avoinna MA-PE 8-16. Ota yhteyttä ja kerro tarpeestasi.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Haarnio">
+  <meta property="og:description" content="Haarnio – palvelua Rataskujalla. Avoinna MA-PE 8-16.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Haarnio",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rataskuja 4"
+    },
+    "telephone": "0409655568",
+    "email": "leo.haarnio@gmail.com",
+    "openingHours": ["Mo-Fr 08:00-16:00"]
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGAATIO -->
+  <header class="site-header" role="banner">
+    <nav class="nav container" aria-label="Päänavigaatio">
+      <a href="/" class="nav__logo" aria-label="Haarnio – etusivu">Haarnio</a>
+
+      <button class="nav__hamburger" aria-label="Avaa valikko" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__links" id="nav-menu" role="list">
+        <li><a href="#palvelut">Palvelut</a></li>
+        <li><a href="#hinnasto">Hinnasto</a></li>
+        <li><a href="#meista">Meistä</a></li>
+        <li><a href="#yhteystiedot">Yhteystiedot</a></li>
+      </ul>
+
+      <a href="#yhteydenotto" class="btn btn--nav">Ota yhteyttä</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Esittely">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__grid-lines"></div>
+      </div>
+      <div class="container hero__content">
+        <div class="hero__badge">MA-PE 8-16</div>
+        <h1 class="hero__title">Haarnio<br><span>Rataskuja 4</span></h1>
+        <p class="hero__lead">
+          Otamme vastaan yhteydenottoja arkisin kello 8-16.
+          Kerro lyhyesti tarpeesi, niin vastaamme saman päivän aikana.
+        </p>
+        <div class="hero__actions">
+          <a href="#yhteydenotto" class="btn btn--primary">Lähetä viesti</a>
+          <a href="tel:0409655568" class="btn btn--ghost">040 965 5568</a>
+        </div>
+        <div class="hero__meta" aria-label="Yhteystiedot pikana">
+          <span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Rataskuja 4
+          </span>
+          <span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12 19.79 19.79 0 0 1 1.08 3.4 2 2 0 0 1 3.06 1.23h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16z"/></svg>
+            040 965 5568
+          </span>
+          <span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            leo.haarnio@gmail.com
+          </span>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span></span>
+      </div>
+    </section>
+
+    <!-- PALVELUT -->
+    <section class="section" id="palvelut" aria-labelledby="palvelut-heading">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="palvelut-heading">Mitä teemme</h2>
+          <p>Alla pääpalvelut lyhyesti. Tarkemmista tarpeista kannattaa kysyä suoraan.</p>
+        </div>
+
+        <div class="services-grid">
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3>Konsultointi</h3>
+            <p>Käymme läpi tilanteesi ja selvitämme parhaan etenemistavan. Tapaaminen kestää tyypillisesti 30-60 min.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            </div>
+            <h3>Suunnittelu</h3>
+            <p>Rakennamme projektisuunnitelman, aikataulun ja selkeän budjetin ennen töiden aloitusta.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3>Toteutus</h3>
+            <p>Hoidamme sovitun työn alusta loppuun. Pidämme sinut ajan tasalla projektin etenemisestä.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Jatkotuki</h3>
+            <p>Projektin jälkeen tavoitat meidät puhelimitse ja sähköpostitse MA-PE 8-16.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- HINNASTO -->
+    <section class="section section--alt" id="hinnasto" aria-labelledby="hinnasto-heading">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="hinnasto-heading">Hinnasto</h2>
+          <p>Hinnat sisältävät ALV 25,5 %. Tarjous isommista kokonaisuuksista erikseen.</p>
+        </div>
+
+        <div class="pricing-table" role="table" aria-label="Palveluiden hinnat">
+          <div class="pricing-table__header" role="row">
+            <span role="columnheader">Palvelu</span>
+            <span role="columnheader">Kesto</span>
+            <span role="columnheader">Hinta</span>
+          </div>
+
+          <div class="pricing-table__row" role="row">
+            <span role="cell">Alkukonsultointi</span>
+            <span role="cell">30 min</span>
+            <span role="cell" class="price">Maksuton</span>
+          </div>
+          <div class="pricing-table__row" role="row">
+            <span role="cell">Suunnittelupalaveri</span>
+            <span role="cell">60 min</span>
+            <span role="cell" class="price">80 €</span>
+          </div>
+          <div class="pricing-table__row" role="row">
+            <span role="cell">Projektisuunnitelma (kirjallinen)</span>
+            <span role="cell"></span>
+            <span role="cell" class="price">150 €</span>
+          </div>
+          <div class="pricing-table__row" role="row">
+            <span role="cell">Toteutus – tuntiveloitus</span>
+            <span role="cell">per tunti</span>
+            <span role="cell" class="price">75 €/h</span>
+          </div>
+          <div class="pricing-table__row" role="row">
+            <span role="cell">Pienprojekti (alle 10 h)</span>
+            <span role="cell">sovitaan</span>
+            <span role="cell" class="price">alkaen 500 €</span>
+          </div>
+          <div class="pricing-table__row" role="row">
+            <span role="cell">Kuukausisopimus (jatkotuki)</span>
+            <span role="cell">MA-PE 8-16</span>
+            <span role="cell" class="price">200 €/kk</span>
+          </div>
+        </div>
+
+        <p class="pricing-note">Laajempien projektien hinnat sovitaan tapauskohtaisesti. Lähetä viesti alla olevalla lomakkeella.</p>
+      </div>
+    </section>
+
+    <!-- MEISTÄ -->
+    <section class="section" id="meista" aria-labelledby="meista-heading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual" aria-hidden="true">
+            <div class="about-visual__shape">
+              <div class="about-visual__inner">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </div>
+            </div>
+            <div class="about-visual__stats">
+              <div class="stat">
+                <span class="stat__num">MA-PE</span>
+                <span class="stat__label">Tavoitettavissa</span>
+              </div>
+              <div class="stat">
+                <span class="stat__num">8-16</span>
+                <span class="stat__label">Aukioloaika</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-text">
+            <h2 id="meista-heading">Leo Haarnio</h2>
+            <p>Haarnio on Rataskuja 4:ssä toimiva yksityinen palveluntarjoaja. Töitä tehdään arkisin kahdeksasta neljään, ja yhteydenottoihin vastataan saman päivän aikana.</p>
+            <p>Kaikki projektit hoidetaan suoraan Leo Haarnion kanssa. Sovitut asiat pidetään, aikataulut ja hinnat lyödään lukkoon kirjallisesti ennen töiden aloitusta.</p>
+            <div class="about-contacts">
+              <a href="tel:0409655568" class="contact-chip">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12 19.79 19.79 0 0 1 1.08 3.4 2 2 0 0 1 3.06 1.23h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16z"/></svg>
+                040 965 5568
+              </a>
+              <a href="mailto:leo.haarnio@gmail.com" class="contact-chip">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                leo.haarnio@gmail.com
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- YHTEYSTIEDOT & LOMAKE -->
+    <section class="section section--dark" id="yhteydenotto" aria-labelledby="yhteydenotto-heading">
+      <div class="container">
+        <div class="contact-grid">
+
+          <div class="contact-info" id="yhteystiedot">
+            <h2 id="yhteydenotto-heading">Ota yhteyttä</h2>
+            <p>Vastaamme arkisin kello 8-16. Kiireellisissä asioissa puhelin on nopein tapa.</p>
+
+            <ul class="contact-list" role="list">
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Rataskuja 4</span>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12 19.79 19.79 0 0 1 1.08 3.4 2 2 0 0 1 3.06 1.23h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16z"/></svg>
+                <a href="tel:0409655568">040 965 5568</a>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <a href="mailto:leo.haarnio@gmail.com">leo.haarnio@gmail.com</a>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>MA-PE 8-16</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact-form-wrap">
+            <form
+              class="contact-form"
+              id="contact-form"
+              action="https://formspree.io/f/LOMAKE_ID"
+              method="POST"
+              novalidate
+              aria-label="Yhteydenottolomake"
+            >
+              <div class="form-group">
+                <label for="name">Nimi <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  autocomplete="name"
+                  placeholder="Etunimi Sukunimi"
+                  aria-required="true"
+                >
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone">Puhelin</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    autocomplete="tel"
+                    placeholder="040 123 4567"
+                  >
+                </div>
+                <div class="form-group">
+                  <label for="email">Sähköposti <span aria-hidden="true">*</span></label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    autocomplete="email"
+                    placeholder="sinä@esimerkki.fi"
+                    aria-required="true"
+                  >
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Viesti <span aria-hidden="true">*</span></label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  placeholder="Kerro lyhyesti mitä tarvitset tai mitä projekti koskee."
+                  aria-required="true"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full" id="submit-btn">
+                <span class="btn__text">Lähetä viesti</span>
+                <span class="btn__loading" aria-hidden="true" hidden>Lähetetään...</span>
+              </button>
+
+              <div class="form-feedback" id="form-feedback" role="alert" aria-live="polite" hidden></div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-logo">Haarnio</p>
+      <p class="footer-address">Rataskuja 4 &nbsp;|&nbsp; 040 965 5568 &nbsp;|&nbsp; leo.haarnio@gmail.com</p>
+      <p class="footer-copy">&copy; <span id="footer-year"></span> Haarnio. Kaikki oikeudet pidätetään.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
